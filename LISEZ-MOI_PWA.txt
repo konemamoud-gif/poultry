@@ -1,0 +1,68 @@
+﻿POULTRY MANAGER CI — APPLICATION POUR TÉLÉPHONE (PWA) · تطبيق الجوال
+Version 1.28.0 · Éditeur : Kone Mamoud — كوني مامود · Support : 07 47 42 34 04 (WhatsApp)
+==========================================================================================
+
+FRANÇAIS
+--------
+Le dossier « pwa » est l'application pour téléphone (Android, iPhone) et tablette. Il se place UNE FOIS
+sur un site Internet en https ; ensuite chaque téléphone l'installe depuis Chrome (ou Safari) et
+l'application fonctionne SANS Internet.
+
+1. METTRE EN LIGNE (éditeur, une seule fois par version)
+   - Copiez TOUT le contenu du dossier « pwa » (index.html, sw.js, manifest.webmanifest, assets, aide)
+     dans un dossier de votre hébergement, par exemple https://votre-site.com/poultry/
+     (cPanel / FTP de votre site, ou un hébergement statique gratuit : Netlify Drop, Cloudflare Pages,
+     GitHub Pages — il suffit d'y déposer le dossier).
+   - L'adresse DOIT commencer par https:// (sinon le téléphone ne propose pas l'installation).
+   - Ne mettez JAMAIS en ligne le dossier « outils » (générateur de licences) ni le reste du ZIP.
+
+2. INSTALLER SUR LE TÉLÉPHONE (chaque utilisateur)
+   - Android : ouvrez l'adresse dans Chrome → bouton « Installer » proposé par le programme
+     (ou menu ⋮ → « Installer l'application » / « Ajouter à l'écran d'accueil »).
+   - iPhone : ouvrez l'adresse dans Safari → bouton Partager → « Sur l'écran d'accueil ».
+   - L'icône « Poultry CI » apparaît sur l'écran d'accueil ; l'application s'ouvre en plein écran.
+   - Après la première ouverture, Internet n'est plus nécessaire.
+
+3. DONNÉES ET SAUVEGARDES
+   - Les données sont enregistrées DANS le téléphone (pas sur le site). Chaque téléphone a ses propres données.
+   - Faites régulièrement « Sauvegarde et restauration → Télécharger toutes les données » et envoyez
+     le fichier .json sur WhatsApp ou sur un ordinateur. Il se restaure sur n'importe quel appareil.
+   - Désinstaller l'application ou effacer les données de Chrome efface les données du téléphone.
+   - La licence est demandée par appareil (identifiant d'installation affiché dans « Licence et à propos »).
+
+4. METTRE À JOUR
+   - Remplacez le contenu du dossier en ligne par le nouveau dossier « pwa ».
+   - À la prochaine ouverture avec Internet, chaque téléphone télécharge la nouvelle version et affiche
+     « Nouvelle version installée — Recharger ». Les données sont conservées.
+
+العربية
+-------
+مجلد «pwa» هو تطبيق الجوال (أندرويد وآيفون) والجهاز اللوحي. يُرفع مرة واحدة على موقع إنترنت بعنوان https،
+ثم يثبّته كل جوال من Chrome (أو Safari)، ويعمل التطبيق بعد ذلك دون إنترنت.
+
+١. الرفع على الإنترنت (الناشر، مرة واحدة لكل إصدار)
+   - انسخ كل محتوى مجلد «pwa» (index.html وsw.js وmanifest.webmanifest وassets وaide) إلى مجلد في استضافتك،
+     مثلاً https://votre-site.com/poultry/
+     (لوحة cPanel أو FTP لموقعك، أو استضافة ثابتة مجانية مثل Netlify Drop أو Cloudflare Pages أو GitHub Pages:
+     يكفي وضع المجلد فيها).
+   - يجب أن يبدأ العنوان بـ https:// وإلا فلن يقترح الجوال التثبيت.
+   - لا ترفع أبداً مجلد «outils» (مولّد التراخيص) ولا بقية ملفات ZIP.
+
+٢. التثبيت على الجوال (كل مستخدم)
+   - أندرويد: افتح العنوان في Chrome ← زر «تثبيت» الذي يقترحه البرنامج
+     (أو القائمة ⋮ ← «تثبيت التطبيق» / «إضافة إلى الشاشة الرئيسية»).
+   - آيفون: افتح العنوان في Safari ← زر المشاركة ← «إضافة إلى الشاشة الرئيسية».
+   - تظهر أيقونة «Poultry CI» على الشاشة الرئيسية، ويُفتح التطبيق بملء الشاشة.
+   - بعد الفتح الأول لا يحتاج إلى الإنترنت.
+
+٣. البيانات والنسخ الاحتياطي
+   - تُحفظ البيانات داخل الجوال (وليس على الموقع)، ولكل جوال بياناته.
+   - نفّذ بانتظام «النسخ الاحتياطي والاستعادة ← تنزيل كل البيانات» وأرسل ملف ‎.json عبر واتساب أو إلى حاسوب،
+     ويمكن استعادته على أي جهاز.
+   - حذف التطبيق أو مسح بيانات Chrome يمسح بيانات الجوال.
+   - الترخيص لكل جهاز (رقم التثبيت يظهر في «الترخيص وحول البرنامج»).
+
+٤. التحديث
+   - استبدل محتوى المجلد على الموقع بمجلد «pwa» الجديد.
+   - عند الفتح التالي مع الإنترنت يحمّل كل جوال الإصدار الجديد ويعرض «تم تثبيت إصدار جديد — إعادة التحميل»،
+     وتبقى البيانات.
